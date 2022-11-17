@@ -21,7 +21,6 @@
         Благодаря ти, SoftUni<a />
         <p class="greenParagraph">I am learning <b>HTML</b> and <strong>CSS!</strong>!</p>
         <p>Казвам се <b>Владислав Иванов</b>.<br>Сайтът ще продължи да се развива, успоредно с развитието на моите умения.</p>
-        <iframe src="https://www.youtube.com/watch?v=byu8LUn4f68" width="320" height="240">МУЗИКА</iframe>
         <img src="images\31812.jpg"></img>
 
 </body>
